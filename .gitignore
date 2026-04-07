@@ -1,0 +1,35 @@
+# === Universal ===
+.env
+.env.*
+credentials*
+*.key
+*.pem
+*.p12
+*.pfx
+secrets.*
+*.secret
+
+# === macOS resource forks ===
+._*
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# === Windows ===
+Thumbs.db
+desktop.ini
+
+# === IDEs ===
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# === Claude Code ===
+.claude/
+
+# === Logs / temp ===
+*.log
+*.tmp
+*.temp
+logs/
